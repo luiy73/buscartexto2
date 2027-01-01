@@ -1,0 +1,5 @@
+Juan tiene 25 años
+María vive en Madrid
+Pedro trabaja en una empresa de tecnología
+Ana estudia programación
+Juan también sabe Python
